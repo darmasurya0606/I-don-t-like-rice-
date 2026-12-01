@@ -1,0 +1,6 @@
+{
+  "name": "Kantin Bahasa Inggris: I Don't Like Rice",
+  "description": "Media pembelajaran interaktif Bahasa Inggris kelas 3 SD tentang materi I Don't Like Rice dengan Meja Makan Virtual, pelafalan suara, latihan kalimat, dan kuis interaktif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
